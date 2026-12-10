@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360" fill="none" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">Time in Claude Code</title>
-  <desc id="card-description">Today: 7m. This week: 12h 5m. All time, since Nov 5, 2026: 131h 25m. Mon: 20m. Tue: 7h 1m. Wed: 4h 36m. Thu: 7m (today). Fri: upcoming. Sat: upcoming. Sun: upcoming. Last updated Dec 10, 2026 04:07 CET. Active time; pauses over 15 min not counted.</desc>
+  <desc id="card-description">Today: 7m. This week: 12h 5m. All time, since Nov 5, 2026: 131h 26m. Mon: 20m. Tue: 7h 1m. Wed: 4h 36m. Thu: 7m (today). Fri: upcoming. Sat: upcoming. Sun: upcoming. Last updated Dec 10, 2026 05:07 CET. Active time; pauses over 15 min not counted.</desc>
   <style>
     svg {
       color-scheme: light dark;
@@ -70,12 +70,12 @@
   <text class="label" x="32" y="173">This week</text>
   <text class="duration" x="31" y="208" font-size="32.00">12<tspan class="unit" font-size="20.80">h</tspan> 5<tspan class="unit" font-size="20.80">m</tspan></text>
   <text class="label" x="32" y="248">All time</text>
-  <text class="duration" x="31" y="279" font-size="29.00">131<tspan class="unit" font-size="18.85">h</tspan> 25<tspan class="unit" font-size="18.85">m</tspan></text>
+  <text class="duration" x="31" y="279" font-size="29.00">131<tspan class="unit" font-size="18.85">h</tspan> 26<tspan class="unit" font-size="18.85">m</tspan></text>
   <text class="since" x="32" y="298">since Nov 5, 2026</text>
   <text class="chart-title" x="347" y="88">Daily activity</text>
   <text class="chart-range" x="808" y="88" text-anchor="end">Mon–Sun</text>
   <rect class="today-column" x="551.50" y="108" width="52" height="191" rx="12"/><path class="grid" d="M 347 148 H 808"/><path class="grid" d="M 347 205.5 H 808"/><path class="grid baseline" d="M 347 263 H 808"/><g aria-label="Mon: 20m"><rect class="bar" x="365.93" y="257.49" width="28" height="5.51" rx="2.75"/><text class="bar-value" x="379.93" y="247.49" font-size="10.50">20m</text><text class="day" x="379.93" y="285">Mon</text></g><g aria-label="Tue: 7h 1m"><rect class="bar" x="431.79" y="148.00" width="28" height="115.00" rx="5.00"/><text class="bar-value" x="445.79" y="138.00" font-size="10.50">7h 1m</text><text class="day" x="445.79" y="285">Tue</text></g><g aria-label="Wed: 4h 36m"><rect class="bar" x="497.64" y="187.70" width="28" height="75.30" rx="5.00"/><text class="bar-value" x="511.64" y="177.70" font-size="10.50">4h 36m</text><text class="day" x="511.64" y="285">Wed</text></g><g aria-label="Thu, today: 7m"><rect class="bar today-bar" x="563.50" y="260.00" width="28" height="3.00" rx="1.50"/><text class="bar-value today-value" x="577.50" y="250.00" font-size="10.50">7m</text><text class="day today-day" x="577.50" y="285">Thu</text><circle class="today-dot" cx="577.50" cy="294" r="2"/></g><g aria-label="Fri: upcoming"><rect class="future-bar" x="629.36" y="243" width="28" height="20" rx="5"/><text class="future-value" x="643.36" y="233">—</text><text class="day" x="643.36" y="285">Fri</text></g><g aria-label="Sat: upcoming"><rect class="future-bar" x="695.21" y="243" width="28" height="20" rx="5"/><text class="future-value" x="709.21" y="233">—</text><text class="day" x="709.21" y="285">Sat</text></g><g aria-label="Sun: upcoming"><rect class="future-bar" x="761.07" y="243" width="28" height="20" rx="5"/><text class="future-value" x="775.07" y="233">—</text><text class="day" x="775.07" y="285">Sun</text></g>
   <path class="rule" d="M 32 319.5 H 808"/>
   <text class="footnote" x="32" y="343">Active time · pauses over 15 min not counted</text>
-  <text class="updated" x="808" y="343">Last updated Dec 10, 2026 04:07 CET</text>
+  <text class="updated" x="808" y="343">Last updated Dec 10, 2026 05:07 CET</text>
 </svg>
